@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.aquasolveapp.AquaSolve</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>AquaSolve</name>
+  <summary>Pool service management for your company</summary>
+  <description>
+    <p>
+      AquaSolve is the desktop client for the AquaSolve pool service
+      management platform. It runs the full company workspace on the
+      desktop: customers, routes, service and repair jobs, quotes,
+      invoices and accounting, with the office and the field team working
+      on the same information.
+    </p>
+    <p>
+      The application works with the information already stored on the
+      computer and synchronizes with the AquaSolve service when an
+      internet connection is available. If the connection drops, the app
+      stays open with the local information and live features resume when
+      the connection returns.
+    </p>
+    <p>
+      AquaSolve is a business service provided by M&amp;N Global Sales LLC.
+      Company subscriptions are contracted directly with the company,
+      outside of this application; the application itself contains no
+      purchases.
+    </p>
+  </description>
+  <developer id="com.aquasolveapp">
+    <name>M&amp;N Global Sales LLC</name>
+  </developer>
+  <url type="homepage">https://aquasolveapp.com/</url>
+  <url type="contact">https://aquasolveapp.com/</url>
+  <launchable type="desktop-id">com.aquasolveapp.AquaSolve.desktop</launchable>
+  <provides>
+    <binary>aquasolve</binary>
+  </provides>
+  <categories>
+    <category>Office</category>
+    <category>ProjectManagement</category>
+  </categories>
+  <keywords>
+    <keyword>pool</keyword>
+    <keyword>service</keyword>
+    <keyword>routes</keyword>
+    <keyword>invoicing</keyword>
+    <keyword>business</keyword>
+  </keywords>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://aquasolveapp.com/flathub/screenshots/login.png</image>
+      <caption>Sign in to the company workspace</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://aquasolveapp.com/flathub/screenshots/login-languages.png</image>
+      <caption>Interface in English, Spanish, Portuguese and French</caption>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-chat">moderate</content_attribute>
+    <content_attribute id="social-info">moderate</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="1.1.4" date="2026-12-13">
+      <description>
+        <p>First desktop release for Linux. The complete AquaSolve workspace packaged for the desktop, with offline opening on local information and in-app connection status messages.</p>
+      </description>
+    </release>
+  </releases>
+</component>

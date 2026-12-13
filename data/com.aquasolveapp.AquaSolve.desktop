@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=AquaSolve
+Comment=Pool service management for your company
+Exec=aquasolve
+Icon=com.aquasolveapp.AquaSolve
+Categories=Office;ProjectManagement;
+Terminal=false
+StartupWMClass=com.aquasolveapp.AquaSolve
+X-Flatpak=com.aquasolveapp.AquaSolve

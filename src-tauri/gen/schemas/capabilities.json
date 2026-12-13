@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capability for the main window: core access plus opening external URLs in the system browser.","local":true,"windows":["main"],"permissions":["core:default","opener:allow-open-url"]}}

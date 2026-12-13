@@ -1,0 +1,19 @@
+[package]
+name = "aquasolve"
+version = "1.1.4"
+description = "AquaSolve — pool service management for your company"
+authors = ["M&N Global Sales LLC"]
+edition = "2021"
+
+[lib]
+name = "aquasolve_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

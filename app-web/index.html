@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>AquaSolve</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/favicon.ico"/><link rel="preload" href="/_expo/static/css/maplibre-gl-8f3221abbffa7718a35923fba0bc1e56.css" as="style">
+<link rel="stylesheet" href="/_expo/static/css/maplibre-gl-8f3221abbffa7718a35923fba0bc1e56.css">
+    <!-- PWA — installable web app (manifest + service worker in /public) -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0A84C6" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="AquaSolve" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-3c99bb2a16866b57dba3881d3821da2c.js" />
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-99c459418b0a372ab07764d671e71b1c.js" />
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-f66ba817fd3650796060cfbd8b526138.js" />
+    <link rel="preload" as="script" href="/_expo/static/js/web/index-3d00234c5e88f7c0cb1996de21fc4a87.js" />
+    <link rel="preload" as="script" href="/_expo/static/js/web/index-630f3f3252af5ebfb90d9e661c3cb796.js" />
+    <link rel="preload" as="script" href="/_expo/static/js/web/index-ec0f49270cdff951ae3915e7829a7037.js" />
+    <style id="app-splash-style">
+      /* Static branded splash — painted before any JS runs (N2). */
+      #app-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 18px;
+        background: #ffffff;
+        transition: opacity 0.25s ease;
+      }
+      #app-splash.app-splash-hide {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #app-splash img {
+        width: 96px;
+        height: 96px;
+        border-radius: 22px;
+      }
+      #app-splash .app-splash-name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        color: #0a84c6;
+      }
+      #app-splash .app-splash-spinner {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 4px solid #e3f2fa;
+        border-top-color: #0a84c6;
+        animation: app-splash-spin 0.9s linear infinite;
+      }
+      @keyframes app-splash-spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    
+    <!-- Static branded splash: visible until React mounts (N2). -->
+    <div id="app-splash" role="status" aria-label="AquaSolve">
+      <img src="/icons/icon-512.png" alt="" />
+      <div class="app-splash-name">AquaSolve</div>
+      <div class="app-splash-spinner"></div>
+    </div>
+    <div id="root"></div>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-8c088df87a31e4e6accd81c554ec290d.js" defer></script><script src="/_expo/static/js/web/__common-da1e6f010055411e64d4cdfdfe13ba1d.js" defer></script><script src="/_expo/static/js/web/entry-b4c58713ab5a8a9e179a7d1621ef4da2.js" defer></script>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('/sw.js').catch(function () {
+          /* Offline install support is best-effort; the app still runs online. */
+        });
+      });
+    }
+  </script>
+
+  <script>
+    /* Remove the static splash the moment React mounts into #root. */
+    (function () {
+      var splash = document.getElementById('app-splash');
+      var root = document.getElementById('root');
+      if (!splash || !root) return;
+      function hide() {
+        splash.classList.add('app-splash-hide');
+        setTimeout(function () {
+          if (splash.parentNode) splash.parentNode.removeChild(splash);
+        }, 300);
+      }
+      if (root.childElementCount > 0) {
+        hide();
+        return;
+      }
+      if ('MutationObserver' in window) {
+        var observer = new MutationObserver(function () {
+          if (root.childElementCount > 0) {
+            observer.disconnect();
+            hide();
+          }
+        });
+        observer.observe(root, { childList: true });
+      }
+    })();
+  </script>
+</body>
+</html>
